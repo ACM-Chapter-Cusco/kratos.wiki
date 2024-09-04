@@ -13,7 +13,7 @@ main            -----+---E---F---G--
 ```
 
 
-### Merge 
+### Merge
 
 ```
 dev branch             +----A---B---C---D--  (deleted)
@@ -21,22 +21,12 @@ dev branch             +----A---B---C---D--  (deleted)
 main            -----+----------------+----E--
 ```
 
+### Bug Fix 
 
 ```
-main                   ----B---C---D--
-                                  /
-prod            -------------A---+---B---C---D--
-```
-
-### Hot Bug Fix 
-
-
-```
-fix branch             +---A---B---C---D--  (deleted)
-                      /               /
-prod            -----+---------------+---E--
-                                        /
-main            -------------------F---+---E--
+fix branch             +----A---B---C---D-- (created)
+                      /              
+main            -----+---E---F---G--
 ```
 
 ---
