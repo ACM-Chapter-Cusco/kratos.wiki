@@ -110,6 +110,8 @@ It is a good practice to have collaborative review, so [Pull Requests should hav
 
 ### Code style
 
+We must follow good practices for making clean code. A guide can be the [Clean Code book](https://gist.github.com/wojteklu/73c6914cc446146b8b533c0988cf8d29).
+
 ### Testing
 
 For now it is not mandatory but it should be important to cover the functionalities minimally with [Unit Tests](https://aws.amazon.com/what-is/unit-testing/#:~:text=A%20unit%20test%20is%20a,developer's%20theoretical%20logic%20behind%20it.).
