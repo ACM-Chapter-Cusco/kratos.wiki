@@ -10,7 +10,7 @@ Branching strategy determines how team approaches code branching.
 
 ### Development
 
-To development a task or feature, a `new branch` must be created from the `main branch` and all changes must be made to that new branch.
+To development a task or feature, a `new branch` must be created from the `main branch` and all changes must be made in that new branch.
 
 ```
 dev branch             +----A---B---C---D-- (created)
@@ -29,6 +29,8 @@ main            -----+---E---F---G--
 ```
 
 ### Merge
+
+To merge a `development` or `bug fix `branch, we will use `Squash Merge` which means that all commits made in any of these branches will be included as a single commit in the main branch.
 
 ```
 dev branch             +----A---B---C---D--  (deleted)
