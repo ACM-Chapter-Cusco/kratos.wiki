@@ -1,10 +1,16 @@
 # Development Document
 
+This guide is the starting point before start contributing to the project.
+
 ---
 
 ## Branching Strategy
 
+Branching strategy determines how team approaches code branching.
+
 ### Development
+
+To development a task or feature, a `new branch` must be created from the `main branch` and all changes must be made to that new branch.
 
 ```
 dev branch             +----A---B---C---D-- (created)
@@ -12,6 +18,15 @@ dev branch             +----A---B---C---D-- (created)
 main            -----+---E---F---G--
 ```
 
+### Bug Fix 
+
+To fix a bug, a `new branch` must be created from the `main branch` and the bug must be fixed in that new branch.
+
+```
+fix branch             +----A---B---C---D-- (created)
+                      /              
+main            -----+---E---F---G--
+```
 
 ### Merge
 
@@ -21,13 +36,7 @@ dev branch             +----A---B---C---D--  (deleted)
 main            -----+----------------+----E--
 ```
 
-### Bug Fix 
 
-```
-fix branch             +----A---B---C---D-- (created)
-                      /              
-main            -----+---E---F---G--
-```
 
 ---
 
