@@ -33,7 +33,7 @@ main            -----+---E---F---G--
 To merge a `development` or `bug fix `branch, we will use `Squash Merge` which means that all commits made in any of these branches will be included as a single commit in the main branch.
 
 ```
-dev/fix branch             +----A---B---C---D--  (deleted)
+dev/fix branch             +----A---B---C---D   (deleted)
                           /                /
 main                -----+----------------+----E--
 ```
